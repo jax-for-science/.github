@@ -13,6 +13,6 @@ This organisation collects workshop material, tutorials, benchmarks, templates, 
 
 ## Workshop
 
-The Lorentz Center workshop, "Differentiable programming: JAX for science", brings together researchers working on differentiable programming, simulation, inference, and scientific computing with JAX.
+The Lorentz Center workshop, "Differentiable programming: JAX for science" from February 15 to 19 2027 in Leiden, brings together researchers working on differentiable programming, simulation, inference, and scientific computing with JAX.
 
 Organisers: Cara Giovanetti, Johanna Haffner, Christoph Weniger, Philip Mocz and Tobias Buck.

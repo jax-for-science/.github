@@ -15,4 +15,4 @@ This organisation collects workshop material, tutorials, benchmarks, templates, 
 
 The Lorentz Center workshop, "Differentiable programming: JAX for science", brings together researchers working on differentiable programming, simulation, inference, and scientific computing with JAX.
 
-Organisers: Christoph Weniger, Tobias Buck, Cara Giovanetti, Philip Mocz, and Johanna Haffner.
+Organisers: Cara Giovanetti, Johanna Haffner, Christoph Weniger, Philip Mocz and Tobias Buck.
